@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Joshua C. Abella</title>
+<meta name="description" content="Joshua C. Abella, software developer and CEO of Conexus in Batangas, Philippines. Web applications, websites and dashboards.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap">
+<style>
+/* VOICE   plain, confident, client-ready
+   IDEA    a name badge on a lanyard, the thing you wear to meet a client
+   PICTURE the badge swings and can be dragged; then large grainy colour cards
+   COLOUR  off-white, studio blue from the photo, navy, persimmon
+   LAYOUT  badge hero, Conexus, service cards, work list, background, contact. Light only. */
+:root{color-scheme:light;--bg:#f6f6f4;--ink:#10141c;--soft:#545a66;--line:#d9dadb;--blue:#1f5fae;--navy:#14233c;--per:#bf4419;
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .5 -.12'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.45'/%3E%3C/svg%3E")}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.in{max-width:1180px;margin-inline:auto;padding-inline:max(16px,3vw)}
+section{padding-block:clamp(52px,6.5vw,92px)}
+h1,h2{font-weight:700;letter-spacing:-.04em;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(32px,4vw,52px);max-width:17em}
+h2{font-size:clamp(32px,4vw,48px)}
+h3{font-weight:650;font-size:21px;line-height:1.25;letter-spacing:-.025em}
+.sub{color:var(--soft);margin-top:10px;max-width:62ch}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:1.5px solid var(--ink);border-radius:99px;background:none;color:var(--ink);font:600 16px/1 "Hanken Grotesk",system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#10141c12}
+.btn.main{background:var(--ink);color:#fff}.btn.main:hover{background:var(--blue);border-color:var(--blue)}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+
+.scene{--w:270px;--drop:104px;position:relative;height:calc(var(--drop) + var(--w)*1.46 + 56px);overflow:clip;overflow-clip-margin:30px}
+.word{position:absolute;left:50%;top:54%;transform:translate(-50%,-50%);font-weight:800;font-size:min(29vw,410px);line-height:1;letter-spacing:-.055em;color:#e3e7ec;user-select:none;white-space:nowrap}
+#strap{position:absolute;inset:0;z-index:1;width:100%;height:100%;pointer-events:none}
+#badge{position:absolute;left:calc(50% - var(--w)/2);top:var(--drop);width:var(--w);transform-origin:50% 0;background:#fff;border-radius:20px;padding:30px 12px 14px;box-shadow:0 24px 44px -18px #14233c73,0 2px 6px #14233c24;cursor:grab;touch-action:pan-y;user-select:none}
+#badge:active{cursor:grabbing}
+#badge::before{content:"";position:absolute;left:50%;top:11px;width:54px;height:9px;margin-left:-27px;border-radius:9px;background:#d4d8de}
+#badge img{width:100%;aspect-ratio:5/5.6;object-fit:cover;border-radius:11px;pointer-events:none}
+#badge b{display:block;font-weight:700;font-size:20px;letter-spacing:-.03em;margin-top:12px;line-height:1.2}
+#badge span{color:var(--soft);font-size:15px}
+.say{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px;padding-block:14px 30px}
+.say h1{flex:1 1 520px}
+
+.cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:32px}
+.c{position:relative;display:flex;gap:22px;min-height:270px;border-radius:18px;overflow:hidden;color:#fff;padding:30px 0 0 30px}
+.c::before{content:"";position:absolute;inset:0;background:var(--grain);mix-blend-mode:soft-light}
+.c>*{position:relative}
+.c div{flex:1 1 0;padding:0 8px 28px 0}
+.c h3{font-size:24px}.c p{margin-top:10px;max-width:36ch}
+.c img{flex:0 0 46%;width:46%;align-self:end;height:82%;object-fit:cover;object-position:left top;border-radius:12px 0 0 0;box-shadow:0 0 30px #0004}
+.all{grid-column:1/-1}.w{grid-column:span 3}.n{grid-column:span 2}
+.c.n{flex-direction:column;gap:0}.c.n div{flex:none;padding:0 30px 20px 0}.c.n img{flex:none;width:84%;height:132px;margin:auto 0 0 auto}
+.c1{background:linear-gradient(155deg,#2f78cd,#174a8c)}
+.c3{background:linear-gradient(155deg,#22706f,#134c4e)}.c4{background:linear-gradient(155deg,#2a3f63,#101c31)}
+
+.cx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;background:#0a0e13;color:#fff;border-radius:22px;overflow:hidden;padding:clamp(26px,4vw,48px) 0 0 clamp(24px,4vw,48px)}
+.cx .logo{width:190px;margin:0 0 24px -18px}
+.cx h2{font-size:clamp(30px,3.4vw,42px)}
+.cx p{margin-top:14px;max-width:46ch;color:#c6ced8}
+.cx ul{margin:22px 0 clamp(26px,4vw,48px)}
+.cx li{padding-block:9px;border-top:1px solid #ffffff2b;font-weight:600}
+.cx .scr{width:100%;height:100%;min-height:220px;object-fit:cover;object-position:left top;border-radius:14px 0 0 0;border:1px solid #ffffff2b;border-width:1px 0 0 1px}
+.cx>div:first-child{padding-right:8px}
+.work{margin-top:32px}
+.work li{display:grid;grid-template-columns:300px minmax(0,1fr) auto;gap:32px;align-items:center;padding-block:24px;border-top:1px solid var(--line)}
+.work li:last-child{border-bottom:1px solid var(--line)}
+.work img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:10px;border:1px solid var(--line)}
+.work h3{font-size:clamp(24px,2.6vw,31px);font-weight:700;letter-spacing:-.04em}
+.work p{color:var(--soft);margin-top:6px;max-width:56ch}.work .t{color:var(--ink);font-size:16px;font-weight:500}
+.go{display:flex;flex-direction:column;gap:8px}
+.go .btn{justify-content:center;min-height:44px;padding:0 18px}
+
+.bg{display:grid;grid-template-columns:210px minmax(0,1fr);gap:12px 32px;border-top:1px solid var(--line);padding-block:30px}
+.bg>h3{color:var(--soft);font-weight:500;font-size:17px;letter-spacing:0}
+.e{display:grid;grid-template-columns:8em minmax(0,1fr);gap:2px 20px;padding-bottom:24px}
+.e:last-child{padding-bottom:0}
+.e span,.e p,.cert span{color:var(--soft)}
+.cert{display:grid;grid-template-columns:1fr 1fr;gap:20px 32px}
+.cert b{display:block;font-weight:650;line-height:1.35}
+.stack{font-weight:700;font-size:clamp(26px,3.7vw,44px);line-height:1.22;letter-spacing:-.04em;display:flex;flex-wrap:wrap;gap:0 .6em;margin-top:22px}
+.stack li:nth-child(3n+1){color:var(--blue)}
+
+.end{position:relative;background:linear-gradient(155deg,#2f78cd,#123f7a);color:#fff;padding-bottom:150px}
+.end :focus-visible{outline-color:#fff}
+.end .btn{border-color:#fff;color:#fff}.end .btn.main{background:#fff;color:var(--ink)}
+.mail{font-size:clamp(19px,3vw,34px);font-weight:600;letter-spacing:-.025em;margin:22px 0;overflow-wrap:anywhere}
+footer{margin-top:48px;font-size:15px}
+.dock{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:9;display:flex;padding:6px;border-radius:99px;background:#fffffff0;box-shadow:0 12px 34px -8px #14233c66,0 0 0 1px #14233c1a}
+.dock a{display:flex;align-items:center;min-height:44px;padding:0 17px;border-radius:99px;font-weight:600;font-size:16px;text-decoration:none}
+.dock a:hover{background:#10141c12}.dock a:last-child{background:var(--ink);color:#fff}.dock a:last-child:hover{background:var(--blue)}
+
+@media(max-width:900px){
+  .cards{grid-template-columns:minmax(0,1fr)}.w,.n{grid-column:auto}.c{min-height:220px}
+  .cx{grid-template-columns:minmax(0,1fr);gap:0}.cx .scr{height:300px}
+  .work li{grid-template-columns:220px minmax(0,1fr);gap:8px 24px;align-items:start}
+  .work img{grid-row:span 2}.go{flex-direction:row}
+}
+@media(max-width:600px){
+  .scene{--w:226px;--drop:70px}
+  .c{flex-direction:column;padding:26px 0 0 24px;gap:0}.c div{flex:none;padding:0 22px 24px 0}.c img{flex:none;width:82%;height:170px}
+  .work li{grid-template-columns:minmax(0,1fr);gap:14px}.work img{grid-row:auto}
+  .bg,.cert{grid-template-columns:minmax(0,1fr)}.e{grid-template-columns:minmax(0,1fr)}
+  .dock a{padding:0 13px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="scene" id="scene">
+    <div class="word" aria-hidden="true">abella</div>
+    <svg id="strap" aria-hidden="true"></svg>
+    <div id="badge"><img src="img/badge.webp" width="510" height="571" alt="Joshua C. Abella in glasses, a white shirt and a navy tie" draggable="false"><b>Joshua C. Abella</b><span>CEO of Conexus<br>Software developer</span></div>
+  </div>
+  <div class="in say">
+    <h1>I build web applications, websites and dashboards that people use at work.</h1>
+    <div class="btns"><a class="btn main" href="#contact">Discuss your project</a><a class="btn" href="#work">See my work</a></div>
+  </div>
+</header>
+
+<main>
+<section id="conexus" style="padding-bottom:0"><div class="in"><div class="cx">
+  <div><img class="logo" src="img/conexus-logo.webp" width="485" height="110" alt="Conexus">
+    <h2>I lead Conexus as CEO</h2>
+    <p>Conexus is a development and design agency. It helps organizations build brands, websites and digital products.</p>
+    <ul><li>Brand and strategy</li><li>UI and UX design</li><li>Software development</li></ul></div>
+  <img class="scr" src="img/conexus.webp" width="1280" height="800" alt="Conexus website home page">
+</div></div></section>
+
+<section id="services"><div class="in">
+  <h2>Services</h2><p class="sub">What I can build for your office or business.</p>
+  <div class="cards">
+    <article class="c w c1"><div><h3>Web applications</h3><p>Systems with accounts, records, approvals and reports, built around how your team works.</p></div><img src="img/explorer.webp" width="1280" height="770" alt=""></article>
+    <article class="c n c3"><div><h3>Websites</h3><p>Fast, clear sites that work on phones and are simple to keep up to date.</p></div><img src="img/sandbox.webp" width="1280" height="800" alt=""></article>
+    <article class="c all c4"><div><h3>Data dashboards</h3><p>Your records turned into totals, charts and reports you can act on.</p></div><img src="img/task.webp" width="1280" height="800" alt=""></article>
+  </div>
+</div></section>
+
+<section id="work"><div class="in">
+  <h2>Selected work</h2>
+  <ul class="work">
+    <li><img src="img/explorer.webp" width="1280" height="770" alt="Batangas Explorer home page with Taal Volcano"><div><h3>Batangas Explorer</h3><p>A tourism platform for the province. Visitors find destinations, events and maps. Tourism offices manage properties, visitor numbers and reports.</p><p class="t">Flask, PostgreSQL. Team project.</p></div><div class="go"><a class="btn main" href="https://batangas-ptcao-pt5b.onrender.com">Visit site</a><a class="btn" href="https://github.com/SirJosh180/Batangas-Tourism-Website">View code</a></div></li>
+    <li><img src="img/sandbox.webp" width="1280" height="800" alt="SandBox home page"><div><h3>SandBox</h3><p>An application portal for a student software program, with a private dashboard where reviewers search, shortlist and export applicants.</p><p class="t">Node.js, Express, PostgreSQL.</p></div><div class="go"><a class="btn main" href="https://sandbox-sepia-gamma.vercel.app">Visit site</a><a class="btn" href="https://github.com/SirJosh180/sandbox">View code</a></div></li>
+    <li><img src="img/bsit.webp" width="1280" height="800" loading="lazy" alt="Accreditation site with links to program documents"><div><h3>BSIT accreditation website</h3><p>One place for the documents, activities and contacts that accreditors need to review a university program.</p><p class="t">Next.js, TypeScript. Team project.</p></div><div class="go"><a class="btn main" href="https://bsit-batstate-u-mabini.vercel.app">Visit site</a><a class="btn" href="https://github.com/SirJosh180/batstate-u-web">View code</a></div></li>
+    <li><img src="img/task.webp" width="1280" height="800" loading="lazy" alt="Project Task Tracker with status totals, a chart and a task table"><div><h3>Project Task Tracker</h3><p>A dashboard for office and academic tasks, with filters, live totals and editing in the table. Shown with sample data.</p><p class="t">Node.js, Express, PostgreSQL.</p></div></li>
+  </ul>
+</div></section>
+
+<section id="about" style="padding-top:0"><div class="in">
+  <h2 style="margin-bottom:30px">Background</h2>
+  <div class="bg"><h3>Experience</h3><div>
+    <div class="e"><span>Current</span><div><h3>Chief Executive Officer</h3><p>Conexus, a development and design agency.</p></div></div>
+    <div class="e"><span>2022–present</span><div><h3>Instructor I</h3><p>Batangas State University. Teaches programming, systems integration, IT project management and cybersecurity, and advises student software projects.</p></div></div>
+    <div class="e"><span>2022–2023</span><div><h3>Application Support Engineer</h3><p>OPSolution. Supported and troubleshot business software.</p></div></div>
+    <div class="e"><span>2020–2022</span><div><h3>Lecturer I</h3><p>Batangas State University</p></div></div>
+    <div class="e"><span>2019–2020</span><div><h3>Associate Technology Engineer</h3><p>AOMOS Information Technology Services. Built client websites, maintained software and contributed to interface design.</p></div></div></div></div>
+  <div class="bg"><h3>Education</h3><div>
+    <div class="e"><span>2026–present</span><div><h3>PhD in Computer Science</h3><p>University of the Philippines Los Baños (admitted)</p></div></div>
+    <div class="e"><span>2020–2026</span><div><h3>Master in Information Technology</h3><p>Batangas State University</p></div></div>
+    <div class="e"><span>2015–2019</span><div><h3>BS Information Technology</h3><p>Major in Business Analytics, Batangas State University</p></div></div></div></div>
+  <div class="bg"><h3>Training</h3><ul class="cert">
+    <li><b>Quality management in digital service delivery</b><span>DICT, 2025</span></li>
+    <li><b>SAP Analytics Cloud</b><span>ASEAN Data Science Explorers, 2025</span></li>
+    <li><b>Data management micro-credential</b><span>Batangas State University, 2024</span></li>
+    <li><b>CCNA courses in networking</b><span>Batangas State University, 2015–2018</span></li></ul></div>
+  <div class="bg" style="display:block"><h3>Tools I work with</h3>
+    <ul class="stack"><li>Python</li><li>PHP</li><li>JavaScript</li><li>Django</li><li>Flask</li><li>Next.js</li><li>Angular</li><li>PostgreSQL</li><li>PostGIS</li><li>Supabase</li><li>Power BI</li><li>Figma</li></ul></div>
+</div></section>
+</main>
+
+<section class="end" id="contact"><div class="in">
+  <h2>Tell me about your project</h2>
+  <p style="margin-top:12px">Send a short description of what you need and when you need it.</p>
+  <p class="mail" id="mail">joshua.abella@g.batstate-u.edu.ph</p>
+  <div class="btns"><button class="btn main" id="copy" type="button">Copy email</button><a class="btn" href="https://github.com/SirJosh180">GitHub</a></div>
+  <footer>Joshua C. Abella, Bauan, Batangas, Philippines.</footer>
+</div></section>
+<nav class="dock" aria-label="Main"><a href="#services">Services</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+// Lanyard: a damped spring holds the badge under its pivot; dragging displaces it.
+const scene=$('scene'),badge=$('badge'),strap=$('strap'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let x=calm?0:-46,y=0,vx=0,vy=0,a=0,va=0,grab=null,raf=0,last=0;
+const paint=()=>{
+  const cx=scene.clientWidth/2,d=badge.offsetTop;
+  badge.style.transform=`translate(${x}px,${y}px) rotate(${a}rad)`;
+  const ex=cx+x,ey=d+y+6,mx=cx+x*.35,my=ey*.55;
+  strap.innerHTML=`<path d="M${cx} -30Q${mx} ${my} ${ex} ${ey-16}" fill="none" stroke="#14233c" stroke-width="22"/><path d="M${cx} -30Q${mx} ${my} ${ex} ${ey-16}" fill="none" stroke="#2f78cd" stroke-width="5"/><g transform="translate(${ex} ${ey}) rotate(${a*57.3})"><rect x="-15" y="-24" width="30" height="13" rx="3" fill="#8b94a1"/><rect x="-5" y="-13" width="10" height="27" rx="5" fill="none" stroke="#8b94a1" stroke-width="3.5"/></g>`;
+};
+const step=t=>{
+  const dt=Math.min((t-last)/1000||.016,.032);last=t;
+  if(!grab){vx+=(-38*x-2.1*vx)*dt;vy+=(-120*y-7*vy)*dt;x+=vx*dt;y+=vy*dt}
+  const aim=-Math.atan2(x,badge.offsetTop+y+190);
+  va+=((aim-a)*90-7*va)*dt;a+=va*dt;paint();
+  raf=grab||Math.abs(x)+Math.abs(y)+Math.abs(vx)+Math.abs(vy)+Math.abs(a)*99+Math.abs(va)*99>.6?requestAnimationFrame(step):0;
+  if(!raf){x=y=a=vx=vy=va=0;paint()}
+};
+const wake=()=>{if(!raf){last=performance.now();raf=requestAnimationFrame(step)}};
+badge.addEventListener('pointerdown',e=>{grab={x:e.clientX-x,y:e.clientY-y};badge.setPointerCapture(e.pointerId);vx=vy=0;wake()});
+badge.addEventListener('pointermove',e=>{if(!grab)return;const l=Math.min(scene.clientWidth/2-60,320);x=Math.max(-l,Math.min(l,e.clientX-grab.x));y=Math.max(-70,Math.min(60,e.clientY-grab.y))});
+const drop=()=>{grab=null;if(calm){x=y=a=0}wake()};
+badge.addEventListener('pointerup',drop);badge.addEventListener('pointercancel',drop);
+paint();if(!calm)wake();
+
+const ro=new ResizeObserver(paint);ro.observe(scene);
+$('copy').addEventListener('click',async()=>{
+  const b=$('copy');
+  try{await navigator.clipboard.writeText($('mail').textContent);b.textContent='Email copied'}
+  catch{getSelection().selectAllChildren($('mail'));b.textContent='Email selected'}
+  setTimeout(()=>b.textContent='Copy email',2000);
+});
+}
+</script>
+</body>
+</html>
