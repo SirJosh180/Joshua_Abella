@@ -2,7 +2,7 @@
 
 Portfolio website of Joshua C. Abella, software developer and CEO of Conexus.
 
-It is a static site with no build step. `index.html` holds the page, styles and script. `img/` holds the images.
+It is a static site with no build step. `index.html` is the portfolio and `cv.html` is the printable CV. `img/` holds the images.
 
 ## Run locally
 
